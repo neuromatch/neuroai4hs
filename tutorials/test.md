@@ -36,7 +36,6 @@ Text for the second card.
 :::
 Text for the third card.
 
-:::{stage}
 ```{code-cell} python
 print("hello world")
 ```
@@ -45,7 +44,6 @@ print("hello world")
 ```{code-cell} python
 print("hello world")
 ```
-:::
 :::
 
 
