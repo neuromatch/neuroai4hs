@@ -9,8 +9,14 @@ kernelspec:
 ---
 
 :::{step} hero
+:kicker: neuromatch academy
 :::
-# Demo of how to build scrolly content
+# *Demo of how to build scrolly content*
+
+## Some more content to display on the hero
+
+### Next line of intro
+
 
 :::{step}
 :section: Basics
@@ -56,3 +62,9 @@ print("hello world")
 :kicker: Fourth Card
 :::
 Text for the fourth card.
+
+
+:::{step} hero
+:kicker: The end
+:::
+# *Thats all folks!*
