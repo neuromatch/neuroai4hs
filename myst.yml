@@ -10,6 +10,7 @@ project:
   github: https://github.com/neuromatch/neuroai4hs
   toc:
     - file: tutorials/intro.md
+    - file: tutorials/test.md
     - file: tutorials/W1D1_Example/chapter_intro.md
       children:
         - file: tutorials/W1D1_Example/W1D1_Tutorial1.md
