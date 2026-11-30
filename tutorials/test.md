@@ -37,7 +37,11 @@ Text for the second card.
 Text for the third card.
 
 ```{code-cell} python
-print("hello world")
+###################################################################
+## Fill out the following then remove
+raise NotImplementedError("Student exercise: need to implement print")
+###################################################################
+print(...)
 ```
 
 :::{nma-solution}
