@@ -41,7 +41,7 @@ print("hello world")
 ```
 
 :::{nma-solution}
-```{code-cell} python
+```python
 print("hello world")
 ```
 :::
