@@ -14,6 +14,9 @@ project:
       children:
         - file: tutorials/W1D1_BrainsAndMachines/further_reading.md
         - file: tutorials/W1D1_BrainsAndMachines/bonus_material.md
+    - file: tutorials/W1D2_FromNeuronsToNetworks/chapter_intro.md
+      children:
+        - file: tutorials/W1D2_FromNeuronsToNetworks/bonus_material.md
 site:
   template: book-theme
   options:
