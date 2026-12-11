@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 560" font-family="Arial, Helvetica, sans-serif">
+  <rect width="1200" height="560" fill="#fdfcf7"/>
+  <!-- Left: the sign as a person sees it -->
+  <rect x="190" y="420" width="20" height="50" fill="#8a9099"/>
+  <rect x="80" y="40" width="240" height="390" rx="18" fill="#fff" stroke="#0b1020" stroke-width="8"/>
+  <text x="200" y="108" text-anchor="middle" font-size="44" font-weight="700" fill="#0b1020">SPEED</text>
+  <text x="200" y="158" text-anchor="middle" font-size="44" font-weight="700" fill="#0b1020">LIMIT</text>
+  <text x="200" y="350" text-anchor="middle" font-size="150" font-weight="700" fill="#0b1020">35</text>
+  <!-- the strip of black tape, extending the middle of the 3 to the left -->
+  <rect x="124" y="281" width="30" height="13" fill="#0b1020"/>
+  <text x="200" y="520" text-anchor="middle" font-size="30" font-weight="700" fill="#0b1020" dx="0">A person reads: 35</text>
+  <!-- arrow -->
+  <path d="M420 240 L640 240" stroke="#0b1020" stroke-width="10" stroke-linecap="round"/>
+  <path d="M615 212 L648 240 L615 268" fill="none" stroke="#0b1020" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="530" y="205" text-anchor="middle" font-size="28" font-weight="700" fill="#5b6478">car camera</text>
+  <!-- Right: the car's dashboard display -->
+  <rect x="720" y="60" width="420" height="360" rx="40" fill="#10172a" stroke="#0b1020" stroke-width="8"/>
+  <circle cx="930" cy="215" r="120" fill="#fff" stroke="#c8302b" stroke-width="22"/>
+  <text x="930" y="262" text-anchor="middle" font-size="130" font-weight="700" fill="#0b1020">85</text>
+  <text x="930" y="385" text-anchor="middle" font-size="30" font-weight="700" fill="#fdfcf7">SPEED LIMIT DETECTED</text>
+  <text x="930" y="520" text-anchor="middle" font-size="30" font-weight="700" fill="#c8302b">The car reads: 85</text>
+</svg>
