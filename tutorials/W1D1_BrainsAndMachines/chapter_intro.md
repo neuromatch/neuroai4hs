@@ -1,5 +1,8 @@
 ---
 title: "Session 1: Brains and Machines"
+kernelspec:
+  name: python3
+  display_name: Python 3
 ---
 
 # Session 1: Brains and Machines
