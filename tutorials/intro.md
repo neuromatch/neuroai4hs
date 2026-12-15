@@ -1,9 +1,10 @@
 ---
-title: "Neuro AI for High School"
+title: "NeuroAI for High School"
 ---
 
-Welcome to Neuro AI for High School.
+Welcome to NeuroAI for High School.
 
-This starter has one example day (`tutorials/W1D1_Example/`) and a project
-stub (`projects/`). Read them, copy what you need, then delete them and add
-your own. Each new day goes in its own folder and in the `toc` in `myst.yml`.
+## PLACEHOLDER: TODO
+Update this with a basic overview of the sessions and their outline and any other related info.
+
+Do this last, once everything else is completed 
