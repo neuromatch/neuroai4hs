@@ -6,6 +6,22 @@ title: "Session 2: From Neurons to Networks"
 
 In the last session, we looked at the major differences between brains and machines in how they function. We saw examples of AI systems being tricked by alterations to images that wouldn't even register to human eyes. Today, we're going to go a layer deeper and look at the internals of these systems, and what single units (neurons) can tell us, alongside collections of units (networks).
 
+:::{anywidget} ./widgets/title_slide.mjs
+{
+  "course_title": "NeuroAI for High School",
+  "course_highlight": "NeuroAI",
+  "session_label": "SESSION 2",
+  "session_title": "Neurons to Networks",
+  "session_highlights": ["Brains", "Machines"],
+  "goals_heading": "Learning Goals",
+  "goals": [
+    "Explain how brains and AI systems store information as patterns.",
+    "Describe how a network can recognize a whole picture from just part of it.",
+    "Compare dense and sparse ways of representing ideas."
+  ]
+}
+:::
+
 ## Do you need to see the whole picture?
 
 Do you need to see an entire picture to know what it is? Let's find out. Below are nine images: logos, street signs and New York landmarks. Each one has been partly covered up. How many can you name?
