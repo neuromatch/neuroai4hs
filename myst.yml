@@ -17,6 +17,9 @@ project:
     - file: tutorials/W1D2_FromNeuronsToNetworks/chapter_intro.md
       children:
         - file: tutorials/W1D2_FromNeuronsToNetworks/bonus_material.md
+    - file: tutorials/W1D3_LearningFromExperience/chapter_intro.md
+      children:
+        - file: tutorials/W1D3_LearningFromExperience/bonus_material.md
 site:
   template: book-theme
   options:

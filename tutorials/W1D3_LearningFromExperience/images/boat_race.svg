@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" font-family="system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif">
+  <title>A boat race course seen from above. A dashed line, labeled "What people wanted", follows the course to the finish line. A solid line, labeled "What scored the most points", shows a boat circling three targets in a lagoon.</title>
+  <defs>
+    <pattern id="check" width="20" height="20" patternUnits="userSpaceOnUse">
+      <rect width="20" height="20" fill="#fff"/><rect width="10" height="10" fill="#10172a"/><rect x="10" y="10" width="10" height="10" fill="#10172a"/>
+    </pattern>
+    <marker id="pen" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5" markerHeight="5" orient="auto">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#2f5fb3"/>
+    </marker>
+    <marker id="red" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5" markerHeight="5" orient="auto">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#d62828"/>
+    </marker>
+  </defs>
+  <!-- land -->
+  <rect width="960" height="560" fill="#bfe3b0"/>
+  <g fill="#9fd18f"><circle cx="70" cy="60" r="26"/><circle cx="110" cy="90" r="20"/><circle cx="880" cy="500" r="28"/><circle cx="560" cy="60" r="22"/><circle cx="900" cy="110" r="18"/></g>
+  <!-- the water course: from the start (left) round to the finish (right), with a lagoon below -->
+  <path d="M0 330 C140 330 180 210 320 200 C460 190 520 270 640 250 C760 230 800 160 960 160 L960 270 C800 270 780 350 640 365 C560 372 540 360 500 372
+           C560 420 560 520 430 530 C300 540 260 430 330 385 C250 380 160 440 0 440 Z" fill="#7fc3e1" stroke="#0b1020" stroke-width="5" stroke-linejoin="round"/>
+  <!-- finish line -->
+  <rect x="905" y="160" width="24" height="110" fill="url(#check)" stroke="#0b1020" stroke-width="3"/>
+  <!-- start line -->
+  <rect x="30" y="330" width="10" height="110" fill="#fdfcf7" stroke="#0b1020" stroke-width="3"/>
+
+  <!-- what people wanted: dashed route to the finish -->
+  <path d="M60 385 C170 385 220 270 320 260 C440 248 520 320 640 305 C760 290 810 215 895 215" fill="none" stroke="#2f5fb3" stroke-width="7" stroke-dasharray="18 12" stroke-linecap="round" marker-end="url(#pen)"/>
+
+  <!-- three targets in the lagoon -->
+  <g stroke="#0b1020" stroke-width="4">
+    <g transform="translate(380 445)"><circle r="22" fill="#ffd23f"/><circle r="11" fill="#f28c28"/></g>
+    <g transform="translate(480 420)"><circle r="22" fill="#ffd23f"/><circle r="11" fill="#f28c28"/></g>
+    <g transform="translate(455 495)"><circle r="22" fill="#ffd23f"/><circle r="11" fill="#f28c28"/></g>
+  </g>
+  <!-- what scored the most points: the boat going round and round -->
+  <path d="M345 430 C350 385 440 370 510 400 C560 425 530 520 455 525 C380 530 335 490 345 430 Z" fill="none" stroke="#d62828" stroke-width="7"/>
+  <path d="M352 404 C360 395 368 390 378 386" fill="none" stroke="#d62828" stroke-width="7" marker-end="url(#red)"/>
+  <path d="M530 487 C522 505 510 515 495 521" fill="none" stroke="#d62828" stroke-width="7" marker-end="url(#red)"/>
+  <!-- the boat -->
+  <g transform="translate(515 420) rotate(70)">
+    <path d="M0 -24 C14 -10 14 14 10 24 H-10 C-14 14 -14 -10 0 -24 Z" fill="#fff" stroke="#0b1020" stroke-width="4"/>
+    <rect x="-6" y="-2" width="12" height="12" rx="3" fill="#fc83b3" stroke="#0b1020" stroke-width="3"/>
+  </g>
+
+  <!-- labels -->
+  <g font-size="30" font-weight="800">
+    <rect x="300" y="110" width="320" height="50" rx="12" fill="#fdfcf7" stroke="#2f5fb3" stroke-width="4"/>
+    <text x="460" y="146" text-anchor="middle" fill="#2f5fb3">What people wanted</text>
+    <path d="M460 162 L450 238" stroke="#2f5fb3" stroke-width="4" stroke-dasharray="6 6"/>
+    <rect x="20" y="486" width="400" height="50" rx="12" fill="#fdfcf7" stroke="#d62828" stroke-width="4"/>
+    <text x="220" y="522" text-anchor="middle" fill="#d62828">What scored the most points</text>
+    <path d="M300 486 L342 462" stroke="#d62828" stroke-width="4" stroke-dasharray="6 6"/>
+  </g>
+</svg>

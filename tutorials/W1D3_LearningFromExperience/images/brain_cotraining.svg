@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" font-family="system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif">
+  <title>One picture goes to a monkey's visual cortex and to an AI network. Brain activity is used in the network's training. The network has two jobs: name the object, and predict the brain activity.</title>
+  <defs>
+    <marker id="head" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#10172a"/>
+    </marker>
+    <marker id="headpen" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#2f5fb3"/>
+    </marker>
+  </defs>
+  <rect width="960" height="560" fill="#fdfcf7"/>
+
+  <!-- the picture -->
+  <g transform="translate(30 200)">
+    <rect width="170" height="150" rx="14" fill="#fff" stroke="#0b1020" stroke-width="5"/>
+    <rect x="12" y="12" width="146" height="126" rx="6" fill="#eef6fb"/>
+    <!-- a simple mug -->
+    <path d="M52 52 H112 V112 Q112 124 100 124 H64 Q52 124 52 112 Z" fill="#f28c28" stroke="#0b1020" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M112 66 Q138 66 138 86 Q138 104 112 104" fill="none" stroke="#0b1020" stroke-width="5"/>
+    <path d="M70 40 q6 -10 0 -18 M90 40 q6 -10 0 -18" fill="none" stroke="#5b6478" stroke-width="4" stroke-linecap="round"/>
+  </g>
+  <path d="M205 245 C250 190 270 150 320 130" fill="none" stroke="#10172a" stroke-width="5" marker-end="url(#head)"/>
+  <path d="M205 310 C250 360 270 390 315 405" fill="none" stroke="#10172a" stroke-width="5" marker-end="url(#head)"/>
+
+  <!-- the monkey, side view, with the visual cortex at the back of the head -->
+  <g transform="translate(330 20)">
+    <circle cx="140" cy="110" r="92" fill="#a06a42" stroke="#0b1020" stroke-width="5"/>
+    <path d="M58 70 C30 80 20 120 36 150 C50 176 88 182 110 168 C126 150 118 96 96 76 C84 66 70 64 58 70 Z" fill="#e9c39b" stroke="#0b1020" stroke-width="4"/>
+    <circle cx="74" cy="104" r="9" fill="#0b1020"/><circle cx="77" cy="101" r="3" fill="#fff"/>
+    <ellipse cx="34" cy="138" rx="4" ry="3" fill="#0b1020"/>
+    <path d="M40 160 Q58 168 72 158" fill="none" stroke="#0b1020" stroke-width="4" stroke-linecap="round"/>
+    <path d="M196 72 C232 92 238 150 198 172 C190 150 186 100 196 72 Z" fill="#fc83b3" stroke="#0b1020" stroke-width="4"/>
+    <text x="228" y="40" font-size="28" font-weight="800" fill="#10172a">visual cortex</text>
+    <path d="M250 50 L224 86" stroke="#10172a" stroke-width="4" marker-end="url(#head)"/>
+  </g>
+
+  <!-- the AI network -->
+  <g transform="translate(330 330)">
+    <rect width="300" height="200" rx="20" fill="#fff" stroke="#0b1020" stroke-width="5"/>
+    <g stroke="#9aa3b5" stroke-width="2.5">
+      <path d="M50 50 L150 40 M50 50 L150 100 M50 50 L150 160 M50 100 L150 40 M50 100 L150 100 M50 100 L150 160 M50 150 L150 40 M50 150 L150 100 M50 150 L150 160"/>
+      <path d="M150 40 L250 70 M150 40 L250 130 M150 100 L250 70 M150 100 L250 130 M150 160 L250 70 M150 160 L250 130"/>
+    </g>
+    <g fill="#7fc3e1" stroke="#0b1020" stroke-width="4">
+      <circle cx="50" cy="50" r="15"/><circle cx="50" cy="100" r="15"/><circle cx="50" cy="150" r="15"/>
+      <circle cx="150" cy="40" r="15"/><circle cx="150" cy="100" r="15"/><circle cx="150" cy="160" r="15"/>
+      <circle cx="250" cy="70" r="15" fill="#fc83b3"/><circle cx="250" cy="130" r="15" fill="#ffd23f"/>
+    </g>
+    <text x="0" y="-14" font-size="28" font-weight="800" fill="#10172a">AI network</text>
+  </g>
+
+  <!-- the two jobs -->
+  <path d="M595 400 H690" fill="none" stroke="#10172a" stroke-width="5" marker-end="url(#head)"/>
+  <path d="M595 460 C640 460 650 486 690 486" fill="none" stroke="#10172a" stroke-width="5" marker-end="url(#head)"/>
+  <g font-size="26" font-weight="800" fill="#10172a">
+    <rect x="700" y="358" width="240" height="88" rx="12" fill="#fde3ee" stroke="#0b1020" stroke-width="4"/>
+    <text x="820" y="395" text-anchor="middle">Predict the</text>
+    <text x="820" y="427" text-anchor="middle">brain activity</text>
+    <rect x="700" y="458" width="240" height="56" rx="12" fill="#fff6cf" stroke="#0b1020" stroke-width="4"/>
+    <text x="820" y="495" text-anchor="middle">Name the object</text>
+  </g>
+
+  <!-- brain activity used in training -->
+  <path d="M630 150 C760 150 840 230 830 350" fill="none" stroke="#2f5fb3" stroke-width="6" stroke-dasharray="14 10" marker-end="url(#headpen)"/>
+  <g transform="translate(700 205)">
+    <rect x="-10" y="-30" width="200" height="44" rx="22" fill="#fdfcf7"/>
+    <text x="90" y="2" font-size="28" font-weight="800" fill="#2f5fb3" text-anchor="middle">brain activity</text>
+  </g>
+  <g stroke="#2f5fb3" stroke-width="4" stroke-linecap="round">
+    <path d="M640 118 v-14 M652 118 v-28 M664 118 v-10 M676 118 v-24 M688 118 v-16"/>
+  </g>
+</svg>

@@ -48,6 +48,7 @@ Click a tile to reveal it, or switch to **Solutions** to see them all.
   ]
 }
 :::
+---
 
 ### Your brain filled in the gaps
 
