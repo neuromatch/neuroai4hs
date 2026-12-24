@@ -4,6 +4,4 @@ title: "Bonus Material"
 
 # Bonus Material
 
-Use this page for optional extra material that goes with this session.
-
-* Add a short description of each bonus item here.
+This page is empty on purpose. It is a placeholder for extra material that may be added to this session later, or moved here from other pages.

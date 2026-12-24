@@ -1,5 +1,5 @@
 ---
-title: "Further reading"
+title: "Further Reading"
 ---
 
 The sources cited in this session are listed under **References** at the end of the session page. The items below go further.

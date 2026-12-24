@@ -12,6 +12,9 @@ project:
     - file: tutorials/intro.md
     - file: tutorials/W1D1_BrainsAndMachines/chapter_intro.md
       children:
+        - file: tutorials/W1D1_BrainsAndMachines/pre_reading.md
+        - file: tutorials/W1D1_BrainsAndMachines/student_version.md
+        - file: tutorials/W1D1_BrainsAndMachines/teacher_slides.md
         - file: tutorials/W1D1_BrainsAndMachines/further_reading.md
         - file: tutorials/W1D1_BrainsAndMachines/bonus_material.md
     - file: tutorials/W1D2_FromNeuronsToNetworks/chapter_intro.md
