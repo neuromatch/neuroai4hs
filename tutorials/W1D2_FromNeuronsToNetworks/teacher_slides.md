@@ -309,19 +309,27 @@ This is a presenter version of Session 2 for a 45-minute lesson. It follows the 
             "cards": [
               {
                 "slot": "Photo: Jennifer Aniston (1)",
-                "fires": true
+                "fires": true,
+                "image": "images/aniston_1.jpg",
+                "alt": "A photo of Jennifer Aniston"
               },
               {
                 "slot": "Photo: Jennifer Aniston (2)",
-                "fires": true
+                "fires": true,
+                "image": "images/aniston_2.jpg",
+                "alt": "Another photo of Jennifer Aniston"
               },
               {
                 "slot": "Photo: another actor",
-                "fires": false
+                "fires": false,
+                "image": "images/will_smith.jpg",
+                "alt": "A photo of the actor Will Smith"
               },
               {
                 "slot": "Photo: a landmark",
-                "fires": false
+                "fires": false,
+                "image": "images/statue_liberty.jpg",
+                "alt": "A photo of the Statue of Liberty"
               }
             ]
           },
@@ -331,11 +339,15 @@ This is a presenter version of Session 2 for a 45-minute lesson. It follows the 
             "cards": [
               {
                 "slot": "Photo: Jennifer Aniston",
-                "fires": true
+                "fires": true,
+                "image": "images/aniston_3.jpg",
+                "alt": "A photo of Jennifer Aniston"
               },
               {
                 "slot": "Photo: Jennifer Aniston with Brad Pitt",
-                "fires": false
+                "fires": false,
+                "image": "images/aniston_pitt.webp",
+                "alt": "A photo of Jennifer Aniston with Brad Pitt"
               }
             ]
           },
@@ -345,15 +357,21 @@ This is a presenter version of Session 2 for a 45-minute lesson. It follows the 
             "cards": [
               {
                 "slot": "Photo: Halle Berry",
-                "fires": true
+                "fires": true,
+                "image": "images/halle_berry.jpg",
+                "alt": "A photo of Halle Berry"
               },
               {
                 "slot": "Drawing: Halle Berry",
-                "fires": true
+                "fires": true,
+                "image": "images/halle_berry_drawing.jpg",
+                "alt": "A drawing of Halle Berry"
               },
               {
                 "slot": "Photo: Halle Berry as Catwoman",
-                "fires": true
+                "fires": true,
+                "image": "images/halle_berry_catwoman.png",
+                "alt": "A photo of Halle Berry as Catwoman"
               },
               {
                 "slot": "Text: HALLE BERRY",
@@ -368,7 +386,9 @@ This is a presenter version of Session 2 for a 45-minute lesson. It follows the 
             "cards": [
               {
                 "slot": "Photo: Oprah Winfrey",
-                "fires": true
+                "fires": true,
+                "image": "images/oprah_1.jpg",
+                "alt": "A photo of Oprah Winfrey"
               },
               {
                 "slot": "Text: OPRAH WINFREY",
@@ -683,7 +703,7 @@ This is a presenter version of Session 2 for a 45-minute lesson. It follows the 
       "target": "0:36",
       "layout": "image",
       "heading": "PULSE, 2020",
-      "image": "images/ethics/pulse_placeholder.svg",
+      "image": "images/obama_pulse.png",
       "alt": "A pixelated photo of Barack Obama next to the face PULSE generated from it, a white man.",
       "caption": "Left: a pixelated photo of Barack Obama. Right: the face PULSE generated from it.",
       "notes": "**Say:** In 2020, researchers released an AI tool called PULSE that could turn a blurry, pixelated photo of a face into a sharp, detailed one. When people gave it a pixelated photo of Barack Obama, it produced the face of a white man. PULSE didn't actually sharpen the photo. It searched through faces it had learned to generate for one that, when blurred, matched the input. It filled in the gaps, and it could only fill them in with the kinds of faces it had learned from. Its creators said the bias was most likely inherited from the photos used to train it.\n\n**Do:** Let the picture sink in before explaining."
@@ -800,8 +820,18 @@ This is a presenter version of Session 2 for a 45-minute lesson. It follows the 
 ![](images/hook/mcdonalds_logo.svg)
 ![](images/hook/statue_liberty.jpg)
 ![](images/jennifer_aniston.jpg)
+![](images/aniston_1.jpg)
+![](images/aniston_2.jpg)
+![](images/will_smith.jpg)
+![](images/statue_liberty.jpg)
+![](images/aniston_3.jpg)
+![](images/aniston_pitt.webp)
+![](images/halle_berry.jpg)
+![](images/halle_berry_drawing.jpg)
+![](images/halle_berry_catwoman.png)
+![](images/oprah_1.jpg)
 ![](images/visual_to_hippocampus.svg)
-![](images/ethics/pulse_placeholder.svg)
+![](images/obama_pulse.png)
 [session_slides.mjs](widgets/session_slides.mjs)
 [title_slide.mjs](widgets/title_slide.mjs)
 [occlusion_grid.mjs](widgets/occlusion_grid.mjs)
