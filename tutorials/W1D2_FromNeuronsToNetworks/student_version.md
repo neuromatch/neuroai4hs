@@ -224,7 +224,7 @@ Now it's your turn. Pick which pictures the network should remember, choose one 
   "result_wrong": "Recalled the wrong memory: {name}",
   "result_blend": "Recalled something that was never stored: a blend",
   "default_stored": ["Smiley", "Heart", "House"],
-  "default_noise": 20,
+  "default_noise": 0,
   "icons": [
     { "name": "Smiley", "pixels": ["..####..", ".#....#.", "#.#..#.#", "#......#", "#.#..#.#", "#..##..#", ".#....#.", "..####.."] },
     { "name": "Frowny", "pixels": ["..####..", ".#....#.", "#.#..#.#", "#......#", "#..##..#", "#.#..#.#", ".#....#.", "..####.."] },

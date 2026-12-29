@@ -520,7 +520,7 @@ This is a presenter version of Session 2 for a 45-minute lesson. It follows the 
           "Heart",
           "House"
         ],
-        "default_noise": 20,
+        "default_noise": 0,
         "icons": [
           {
             "name": "Smiley",
