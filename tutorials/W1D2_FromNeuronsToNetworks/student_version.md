@@ -48,21 +48,21 @@ This is called **pattern completion**: recognizing a whole thing from just a pie
 
 :::{note} Go deeper: completing a pattern takes extra time
 :class: dropdown
-In a 2018 study, scientists showed people pictures of objects with most of the object hidden. People could still recognize objects when less than 15% was visible. But if a second image was flashed straight afterward, interrupting the brain, recognition mostly broke down. Recordings from inside the brain showed that responses to partly hidden objects arrived later than responses to whole objects.
+In a 2018 study, scientists showed people pictures of objects with most of the object hidden. People could still recognize objects when less than 15% was visible. But if a second image was flashed straight afterward, interrupting the brain, recognition mostly broke down. Recordings from inside the brain showed that responses to partly hidden objects arrived later than responses to whole objects [@tang2018].
 
 This suggests that filling in the gaps takes extra processing: signals loop back and forth in the brain until the pattern settles. Standard AI vision models, which pass information through in one direction only, struggled with the same images. When the researchers added connections that looped back, the model did much better. We'll come back to this idea later in the session.
 :::
 
 :::{admonition} Brain fact: what if you can't picture it?
 :class: tip
-Some people recognize the covered-up images just as well as everyone else, but they don't "see" the missing part in their mind at all. They can't form pictures in their head on purpose. This is called **aphantasia**. Scientists named it in 2015, and a large international study found it in about 1 in 100 people. Many people with aphantasia only discover it when they realize other people really do "see" things in their mind's eye.
+Some people recognize the covered-up images just as well as everyone else, but they don't "see" the missing part in their mind at all. They can't form pictures in their head on purpose. This is called **aphantasia**. Scientists named it in 2015, and a large international study found it in about 1 in 100 people [@zeman2015; @wright2024]. Many people with aphantasia only discover it when they realize other people really do "see" things in their mind's eye.
 
 We won't go further into it here, but if this sounds familiar, you might have aphantasia. It's simply a different way that brains work.
 :::
 
 ## One neuron, one idea?
 
-So far, we've described memories as patterns spread across many neurons. But in 2005, scientists found something that seemed to suggest the opposite.
+So far, we've described memories as patterns spread across many neurons. But in 2005, scientists found something that seemed to suggest the opposite [@quiroga2005; @quiroga2009].
 
 :::{anywidget} ./widgets/concept_cells.mjs
 {
@@ -174,7 +174,7 @@ Electrodes are only placed in patients' brains when there is a medical reason, a
 
 ## How could a network fill in the gaps?
 
-You've seen that your brain can recognize a whole image from just a piece of it. Scientists have been building simple computer models of this since the 1980s. One of the best known is the **Hopfield network**, invented by the physicist John Hopfield in 1982. In 2024, he shared the Nobel Prize in Physics for this kind of work.
+You've seen that your brain can recognize a whole image from just a piece of it. Scientists have been building simple computer models of this since the 1980s. One of the best known is the **Hopfield network**, invented by the physicist John Hopfield in 1982 [@hopfield1982]. In 2024, he shared the Nobel Prize in Physics for this kind of work.
 
 A Hopfield network doesn't need any background in AI to understand. It's just a grid of squares that can be on or off, and connections between them. Click through to see how it stores and recalls a memory.
 
@@ -266,7 +266,7 @@ After enough practice, the model has built up its own representations of words, 
 % DRAFT: the dropdown below may be deleted if it turns out to be too complex for learners. Alex to decide.
 :::{note} [DRAFT: maybe delete if too complex] Go deeper: patches and diffusion
 :class: dropdown
-**Patches.** Some image models cut a picture into a grid of small squares called patches. During training, they hide up to three-quarters of the patches at random and learn to rebuild the missing ones. Researchers found this works well even when most of the image is hidden.
+**Patches.** Some image models cut a picture into a grid of small squares called patches. During training, they hide up to three-quarters of the patches at random and learn to rebuild the missing ones. Researchers found this works well even when most of the image is hidden [@he2022].
 
 **Diffusion.** Many AI image generators use a method called diffusion. During training, a picture is gradually covered in random static, a bit at a time, until nothing of the original is left. The model learns to undo one small step of static at a time. To create a brand-new image, it starts from pure static and removes the noise step by step, filling in a picture that was never there. It's like filling in the blanks, where the blank is the whole image.
 :::
@@ -280,7 +280,7 @@ We've now seen two ways to store a memory:
 
 Real brains probably use both. Areas like the visual cortex use dense patterns, spread across many neurons. Areas like the hippocampus seem to use sparser codes. And interestingly, a part of the hippocampus called CA3 is packed with looping connections, a bit like a Hopfield network, which may be how it fills in memories from partial clues.
 
-AI shows both at once, too. Inside a large AI model, each artificial neuron is involved in lots of unrelated things: the code is dense. But researchers have found ways to pull out sparse **features** from that tangle: patterns spread across many neurons that stand for a single concept. Sound familiar?
+AI shows both at once, too. Inside a large AI model, each artificial neuron is involved in lots of unrelated things: the code is dense. But researchers have found ways to pull out sparse **features** from that tangle: patterns spread across many neurons that stand for a single concept [@templeton2024]. Sound familiar?
 
 :::{admonition} An AI concept cell?
 :class: tip
@@ -301,7 +301,7 @@ In 2020, researchers released an AI tool called PULSE that could turn a blurry, 
 Left: a pixelated photo of Barack Obama. Right: the face PULSE generated from it.
 :::
 
-PULSE didn't actually sharpen the photo. It searched through faces it had learned to generate for one that, when blurred, matched the pixelated input. It filled in the gaps, just like the networks in this session. And it could only fill them in with the kinds of faces it had learned from. Its creators said the bias was most likely inherited from the photos used to train it.
+PULSE didn't actually sharpen the photo. It searched through faces it had learned to generate for one that, when blurred, matched the pixelated input. It filled in the gaps, just like the networks in this session. And it could only fill them in with the kinds of faces it had learned from. Its creators said the bias was most likely inherited from the photos used to train it [@menon2020].
 
 ### How memory leads to bias
 
@@ -310,7 +310,7 @@ Everything we've learned today explains how this happens:
 1. **What a system stores shapes its valleys.** A network's memory lives in its connections, and those come entirely from the examples it learned from. Every example deepens its own valley.
 2. **Filling in the gaps means rolling into the nearest, deepest valley.** Given a blurry or incomplete input, a system settles on the stored pattern that fits best. It can't produce something it never learned.
 3. **Too few examples of a group.** If a group of people is rare in the training data, their valleys are shallow. A blurry face from that group can roll into the valley of the majority instead. That's what happened with PULSE.
-4. **Too many examples of a group.** Police face recognition systems often search databases of mug shots, the photos taken when someone is arrested. Because of differences in arrest rates, Black Americans appear in these databases more often than their share of the population would suggest. More photos means more chances of a wrong match. Innocent people from that group are more likely to be flagged, and face recognition has also been found to be less accurate for Black faces. People have been wrongly arrested after face recognition got it wrong.
+4. **Too many examples of a group.** Police face recognition systems often search databases of mug shots, the photos taken when someone is arrested. Because of differences in arrest rates, Black Americans appear in these databases more often than their share of the population would suggest [@garvie2016]. More photos means more chances of a wrong match. Innocent people from that group are more likely to be flagged, and face recognition has also been found to be less accurate for Black faces. People have been wrongly arrested after face recognition got it wrong.
 
 It's important to be clear: being over-represented in a mug shot database reflects who gets arrested, not who commits crimes.
 

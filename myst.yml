@@ -22,6 +22,7 @@ project:
         - file: tutorials/W1D2_FromNeuronsToNetworks/pre_reading.md
         - file: tutorials/W1D2_FromNeuronsToNetworks/student_version.md
         - file: tutorials/W1D2_FromNeuronsToNetworks/teacher_slides.md
+        - file: tutorials/W1D2_FromNeuronsToNetworks/further_reading.md
         - file: tutorials/W1D2_FromNeuronsToNetworks/bonus_material.md
 site:
   template: book-theme
