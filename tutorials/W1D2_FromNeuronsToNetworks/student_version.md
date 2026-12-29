@@ -25,15 +25,15 @@ Click a tile to reveal it, or switch to **Solutions** to see them all.
   "reveal_hint": "Click a tile to reveal it",
   "reset_label": "Cover them up again",
   "tiles": [
-    { "image": "images/hook/tile1.svg", "label": "Logo 1 (to be chosen)", "alt": "A logo, partly covered", "visible": 55, "mask": "right" },
-    { "image": "images/hook/tile2.svg", "label": "Street sign 1 (to be chosen)", "alt": "A street sign, partly covered", "visible": 50, "mask": "blocks", "seed": 2 },
-    { "image": "images/hook/tile3.svg", "label": "Landmark 1 (to be chosen)", "alt": "A New York landmark, partly covered", "visible": 45, "mask": "top" },
-    { "image": "images/hook/tile4.svg", "label": "Logo 2 (to be chosen)", "alt": "A logo, partly covered", "visible": 60, "mask": "left" },
-    { "image": "images/hook/tile5.svg", "label": "Landmark 2 (to be chosen)", "alt": "A New York landmark, partly covered", "visible": 30, "mask": "blocks", "seed": 5 },
-    { "image": "images/hook/tile6.svg", "label": "Logo 3 (to be chosen)", "alt": "A logo, partly covered", "visible": 50, "mask": "bottom" },
-    { "image": "images/hook/tile7.svg", "label": "Street sign 2 (to be chosen)", "alt": "A street sign, partly covered", "visible": 45, "mask": "blocks", "seed": 7 },
-    { "image": "images/hook/tile8.svg", "label": "Logo 4 (to be chosen)", "alt": "A logo, partly covered", "visible": 30, "mask": "left" },
-    { "image": "images/hook/tile9.svg", "label": "Landmark 3 (to be chosen)", "alt": "A New York landmark, partly covered", "visible": 20, "mask": "blocks", "seed": 9 }
+    { "image": "images/hook/apple_logo.svg", "label": "Apple", "alt": "A logo, partly covered", "visible": 55, "mask": "right", "fit": "contain" },
+    { "image": "images/hook/stop_sign.svg", "label": "Stop sign", "alt": "A street sign, partly covered", "visible": 50, "mask": "blocks", "seed": 2, "fit": "contain" },
+    { "image": "images/hook/empire_state.jpg", "label": "Empire State Building", "alt": "A New York landmark, partly covered", "visible": 45, "mask": "top" },
+    { "image": "images/hook/app_icon.svg", "label": "TikTok", "alt": "A logo, partly covered", "visible": 60, "mask": "left", "fit": "contain" },
+    { "image": "images/hook/brooklyn_bridge.jpg", "label": "Brooklyn Bridge", "alt": "A New York landmark, partly covered", "visible": 30, "mask": "blocks", "seed": 5 },
+    { "image": "images/hook/nike_logo.svg", "label": "Nike", "alt": "A logo, partly covered", "visible": 50, "mask": "bottom", "fit": "contain" },
+    { "image": "images/hook/subway_bullet.svg", "label": "Subway sign (S train)", "alt": "A street sign, partly covered", "visible": 45, "mask": "blocks", "seed": 7, "fit": "contain" },
+    { "image": "images/hook/mcdonalds_logo.svg", "label": "McDonald's", "alt": "A logo, partly covered", "visible": 30, "mask": "left", "fit": "contain" },
+    { "image": "images/hook/statue_liberty.jpg", "label": "Statue of Liberty", "alt": "A New York landmark, partly covered", "visible": 20, "mask": "blocks", "seed": 9 }
   ]
 }
 :::
@@ -372,15 +372,15 @@ We'll dig into this question throughout the rest of the course.
 % When you add or rename a widget image, update this list too.
 ::::{div}
 :class: widget-images
-![](images/hook/tile1.svg)
-![](images/hook/tile2.svg)
-![](images/hook/tile3.svg)
-![](images/hook/tile4.svg)
-![](images/hook/tile5.svg)
-![](images/hook/tile6.svg)
-![](images/hook/tile7.svg)
-![](images/hook/tile8.svg)
-![](images/hook/tile9.svg)
+![](images/hook/apple_logo.svg)
+![](images/hook/stop_sign.svg)
+![](images/hook/empire_state.jpg)
+![](images/hook/app_icon.svg)
+![](images/hook/brooklyn_bridge.jpg)
+![](images/hook/nike_logo.svg)
+![](images/hook/subway_bullet.svg)
+![](images/hook/mcdonalds_logo.svg)
+![](images/hook/statue_liberty.jpg)
 ![](images/jennifer_aniston.jpg)
 ::::
 
