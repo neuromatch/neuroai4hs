@@ -85,27 +85,27 @@ So far, we've described memories as patterns spread across many neurons. But in 
       "caption": "In one patient, a single neuron fired strongly for many different photos of the actor Jennifer Aniston, and stayed quiet for photos of other people, animals and places.",
       "neuron": "\"Jennifer Aniston\" neuron",
       "cards": [
-        { "slot": "Photo: Jennifer Aniston (1)", "fires": true },
-        { "slot": "Photo: Jennifer Aniston (2)", "fires": true },
-        { "slot": "Photo: another actor", "fires": false },
-        { "slot": "Photo: a landmark", "fires": false }
+        { "slot": "Photo: Jennifer Aniston (1)", "fires": true, "image": "images/aniston_1.jpg", "alt": "A photo of Jennifer Aniston" },
+        { "slot": "Photo: Jennifer Aniston (2)", "fires": true, "image": "images/aniston_2.jpg", "alt": "Another photo of Jennifer Aniston" },
+        { "slot": "Photo: another actor", "fires": false, "image": "images/will_smith.jpg", "alt": "A photo of the actor Will Smith" },
+        { "slot": "Photo: a landmark", "fires": false, "image": "images/statue_liberty.jpg", "alt": "A photo of the Statue of Liberty" }
       ]
     },
     {
       "caption": "But when Jennifer Aniston appeared in a photo together with Brad Pitt, the neuron stayed quiet.",
       "neuron": "\"Jennifer Aniston\" neuron",
       "cards": [
-        { "slot": "Photo: Jennifer Aniston", "fires": true },
-        { "slot": "Photo: Jennifer Aniston with Brad Pitt", "fires": false }
+        { "slot": "Photo: Jennifer Aniston", "fires": true, "image": "images/aniston_3.jpg", "alt": "A photo of Jennifer Aniston" },
+        { "slot": "Photo: Jennifer Aniston with Brad Pitt", "fires": false, "image": "images/aniston_pitt.webp", "alt": "A photo of Jennifer Aniston with Brad Pitt" }
       ]
     },
     {
       "caption": "In another patient, a neuron fired for photos of the actor Halle Berry, for a drawing of her, for photos of her dressed as Catwoman with her face partly hidden, and even for the letters of her name.",
       "neuron": "\"Halle Berry\" neuron",
       "cards": [
-        { "slot": "Photo: Halle Berry", "fires": true },
-        { "slot": "Drawing: Halle Berry", "fires": true },
-        { "slot": "Photo: Halle Berry as Catwoman", "fires": true },
+        { "slot": "Photo: Halle Berry", "fires": true, "image": "images/halle_berry.jpg", "alt": "A photo of Halle Berry" },
+        { "slot": "Drawing: Halle Berry", "fires": true, "image": "images/halle_berry_drawing.jpg", "alt": "A drawing of Halle Berry" },
+        { "slot": "Photo: Halle Berry as Catwoman", "fires": true, "image": "images/halle_berry_catwoman.png", "alt": "A photo of Halle Berry as Catwoman" },
         { "slot": "Text: HALLE BERRY", "fires": true, "text": true }
       ]
     },
@@ -113,7 +113,7 @@ So far, we've described memories as patterns spread across many neurons. But in 
       "caption": "A later study went further. One neuron fired for pictures of the TV host Oprah Winfrey, for her name written on a screen, and for a computer voice saying \"Oprah\".",
       "neuron": "\"Oprah Winfrey\" neuron",
       "cards": [
-        { "slot": "Photo: Oprah Winfrey", "fires": true },
+        { "slot": "Photo: Oprah Winfrey", "fires": true, "image": "images/oprah_1.jpg", "alt": "A photo of Oprah Winfrey" },
         { "slot": "Text: OPRAH WINFREY", "fires": true, "text": true },
         { "slot": "Sound: \"Oprah\"", "fires": true, "sound": true }
       ]
@@ -306,7 +306,7 @@ This section discusses racial bias in AI systems, including systems used by poli
 
 In 2020, researchers released an AI tool called PULSE that could turn a blurry, pixelated photo of a face into a sharp, detailed one. Then people noticed a problem. When they gave it a pixelated photo of Barack Obama, it produced the face of a white man.
 
-:::{figure} images/ethics/pulse_placeholder.svg
+:::{figure} images/obama_pulse.png
 :alt: A pixelated photo of Barack Obama next to the face PULSE generated from it, a white man.
 :width: 80%
 Left: a pixelated photo of Barack Obama. Right: the face PULSE generated from it.
@@ -382,6 +382,16 @@ We'll dig into this question throughout the rest of the course.
 ![](images/hook/mcdonalds_logo.svg)
 ![](images/hook/statue_liberty.jpg)
 ![](images/jennifer_aniston.jpg)
+![](images/aniston_1.jpg)
+![](images/aniston_2.jpg)
+![](images/will_smith.jpg)
+![](images/statue_liberty.jpg)
+![](images/aniston_3.jpg)
+![](images/aniston_pitt.webp)
+![](images/halle_berry.jpg)
+![](images/halle_berry_drawing.jpg)
+![](images/halle_berry_catwoman.png)
+![](images/oprah_1.jpg)
 ::::
 
 :::{nma-instructor}
