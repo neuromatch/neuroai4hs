@@ -715,9 +715,9 @@ This is a presenter version of Session 2 for a 45-minute lesson. It follows the 
       "target": "0:40",
       "layout": "discuss",
       "questions": [
-        "Who should be responsible for checking that an AI system's training data is fair: the people who build it, the people who buy it, or someone else?",
-        "If a face recognition system is right 99% of the time, should police use it? What would you want to know first?",
-        "Can you think of another system, not about faces, that might fill in gaps unfairly because of what it learned from?"
+        "Who should check that AI training data is fair: builders, buyers or someone else?",
+        "If face recognition is right 99% of the time, should police use it?",
+        "What other system might fill in gaps unfairly because of what it learned from?"
       ],
       "notes": "**Say:** Choose one question. You can answer out loud or in writing.\n\n**Do:** About 2 minutes. Pairs first, then two or three answers for the class. Students can write instead of speaking. If discussion becomes personal or heated, bring it back to the system: \"What in the data or design caused this?\" Follow-up prompt for the 99% question: \"How many people would be wrongly matched if it searched a million faces?\""
     },
