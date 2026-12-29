@@ -12,3 +12,6 @@ The sources cited in this session are listed under **References** at the end of 
 
 ### Golden Gate Claude
 - See this session's Bonus Material page.
+
+### PULSE and bias
+- DeepLearning.AI (2020, July 1). Behind the Pulse controversy about bias in machine learning. *The Batch*. https://www.deeplearning.ai/the-batch/image-resolution-in-black-and-white
