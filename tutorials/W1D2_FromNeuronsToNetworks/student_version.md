@@ -263,13 +263,24 @@ Filling in gaps isn't just something brains do. It's also how many of today's AI
 
 After enough practice, the model has built up its own representations of words, objects and ideas, just from filling in blanks.
 
-% DRAFT: the dropdown below may be deleted if it turns out to be too complex for learners. Alex to decide.
-:::{note} [DRAFT: maybe delete if too complex] Go deeper: patches and diffusion
+::::{note} Go deeper: patches and diffusion
 :class: dropdown
 **Patches.** Some image models cut a picture into a grid of small squares called patches. During training, they hide up to three-quarters of the patches at random and learn to rebuild the missing ones. Researchers found this works well even when most of the image is hidden [@he2022].
 
-**Diffusion.** Many AI image generators use a method called diffusion. During training, a picture is gradually covered in random static, a bit at a time, until nothing of the original is left. The model learns to undo one small step of static at a time. To create a brand-new image, it starts from pure static and removes the noise step by step, filling in a picture that was never there. It's like filling in the blanks, where the blank is the whole image.
+:::{figure} images/fill_in/patches.svg
+:alt: A cartoon house in the sunshine is cut into a 4 by 4 grid of patches. The patches are lined up in a row. Most of them are hidden, and a model rebuilds the whole picture.
+:width: 100%
+The picture is cut into patches and lined up for the model. Most patches are hidden, and the model learns to rebuild them.
 :::
+
+**Diffusion.** Many AI image generators use a method called diffusion. During training, a picture is gradually covered in random static, a bit at a time, until nothing of the original is left. The model learns to undo one small step of static at a time. To create a brand-new image, it starts from pure static and removes the noise step by step, filling in a picture that was never there. It's like filling in the blanks, where the blank is the whole image.
+
+:::{figure} images/fill_in/diffusion.svg
+:alt: Top row: a cartoon house is covered in more and more static until only static is left. Bottom row: starting from pure static, a model removes the static step by step until a new house picture appears.
+:width: 100%
+Top: during training, static is added a bit at a time. Bottom: to create a new picture, the model starts from static and removes it step by step.
+:::
+::::
 
 ## Spread out, or a small team?
 
