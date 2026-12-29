@@ -44,6 +44,8 @@ nma:
   content:
     - tutorials
     - projects
+  style:
+    extra: _static/course.css
   # Needed only if a page uses {nma-feedback}. Ask the datatops owner for
   # your own project and key; do not reuse another course's.
   # feedback:
