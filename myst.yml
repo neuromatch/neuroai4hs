@@ -19,6 +19,7 @@ project:
         - file: tutorials/W1D1_BrainsAndMachines/bonus_material.md
     - file: tutorials/W1D2_FromNeuronsToNetworks/chapter_intro.md
       children:
+        - file: tutorials/W1D2_FromNeuronsToNetworks/pre_reading.md
         - file: tutorials/W1D2_FromNeuronsToNetworks/student_version.md
         - file: tutorials/W1D2_FromNeuronsToNetworks/bonus_material.md
 site:

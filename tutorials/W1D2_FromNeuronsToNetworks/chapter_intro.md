@@ -24,3 +24,5 @@ In the last session, we looked at the major differences between brains and machi
   ]
 }
 :::
+
+New words in this session? Look through the [key words](pre_reading.md) first, or come back to them whenever you get stuck.
