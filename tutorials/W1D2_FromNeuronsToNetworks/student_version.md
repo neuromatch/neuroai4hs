@@ -67,7 +67,7 @@ So far, we've described memories as patterns spread across many neurons. But in 
 :::{anywidget} ./widgets/concept_cells.mjs
 {
   "eyebrow": "SESSION 2 · CONCEPT CELLS",
-  "title": "The Jennifer Aniston neuron",
+  "title": "Neurons that stand for ideas",
   "next_label": "Next",
   "back_label": "Back",
   "steps": [

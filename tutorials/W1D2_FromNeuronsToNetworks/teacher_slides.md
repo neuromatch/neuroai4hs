@@ -289,7 +289,7 @@ This is a presenter version of Session 2 for a 45-minute lesson. It follows the 
       "widget": "concept_cells.mjs",
       "data": {
         "eyebrow": "SESSION 2 · CONCEPT CELLS",
-        "title": "The Jennifer Aniston neuron",
+        "title": "Neurons that stand for ideas",
         "next_label": "Next",
         "back_label": "Back",
         "steps": [
@@ -659,6 +659,36 @@ This is a presenter version of Session 2 for a 45-minute lesson. It follows the 
       "notes": "**Say:** Filling in gaps isn't just something brains do. It's also how many of today's AI systems learn. Instead of being told the right answer by a person, a model is shown text or images with pieces hidden, and it practices guessing what's missing. A chatbot's language model learns by predicting the next word in billions of sentences. Some image models learn by hiding most of a picture and guessing the rest. After enough practice, the model has built up its own representations of words, objects and ideas.\n\n**Do:** Click to reveal each point."
     },
     {
+      "section": "blank",
+      "target": "0:30",
+      "layout": "image",
+      "heading": "Filling in pictures: patches",
+      "image": "images/fill_in/patches.svg",
+      "alt": "A cartoon house in the sunshine is cut into a 4 by 4 grid of patches. The patches are lined up in a row. Most of them are hidden, and a model rebuilds the whole picture.",
+      "caption": "The picture is cut into patches and lined up for the model. Most patches are hidden, and the model learns to rebuild them.",
+      "notes": "**Say:** Some image models cut a picture into a grid of small squares called patches. During training, they hide most of the patches, up to three-quarters of them, and learn to rebuild the missing ones. Researchers found this works well even when most of the picture is hidden.\n\n**Do:** Walk through the four stages from left to right. Ask: \"How could a model work out what belongs in a hidden patch?\""
+    },
+    {
+      "section": "blank",
+      "target": "0:31",
+      "layout": "image",
+      "heading": "Filling in pictures: diffusion",
+      "image": "images/fill_in/diffusion.svg",
+      "alt": "Top row: a cartoon house is covered in more and more static until only static is left. Bottom row: starting from pure static, a model removes the static step by step until a new house picture appears.",
+      "caption": "Top: during training, static is added a bit at a time. Bottom: to create a new picture, the model starts from static and removes it step by step.",
+      "notes": "**Say:** Many AI image generators use a method called diffusion. During training, a picture is covered in random static, a bit at a time, until nothing of the original is left. The model learns to undo one small step of static at a time. To create a brand-new picture, it starts from pure static and removes it step by step. It's like filling in the blanks, where the blank is the whole picture.\n\n**Do:** Point to the top row first, then the bottom row. Point out that the new house has a different door: the model made a new picture, not a copy of one it had seen."
+    },
+    {
+      "section": "blank",
+      "target": "0:31",
+      "layout": "image",
+      "heading": "Filling in words",
+      "image": "images/fill_in/language.svg",
+      "alt": "Three rows. Top: the sentence \"The dog chased the ball across the park.\" Middle: the same sentence with three words hidden behind question marks. Bottom: a model fills in the missing words: dog, ball and park.",
+      "caption": "Some language models learn by filling in hidden words. Chatbots practice a similar task: predicting the next word.",
+      "notes": "**Say:** Language models learn the same way. They are shown real text with some words hidden, and they practice predicting what goes in each gap. The models behind chatbots practice a very similar task: predicting the next word. After billions of guesses, a model has built up its own representations of words and ideas.\n\n**Do:** Cover the bottom row, or ask students not to look at it, and have the class fill in the three gaps in the middle row first. Most will get them right, for the same reason the model does: they have seen sentences like this many times."
+    },
+    {
       "section": "dense",
       "target": "0:32",
       "layout": "points",
@@ -714,13 +744,13 @@ This is a presenter version of Session 2 for a 45-minute lesson. It follows the 
       "layout": "points",
       "heading": "How memory leads to bias",
       "points": [
-        "What a system stores shapes its valleys",
-        "Filling gaps means rolling into the nearest, deepest valley",
-        "Too few examples of a group: shallow valleys",
-        "Too many examples of a group: more wrong matches"
+        "An AI can only fill in gaps using the examples it learned from",
+        "Too few photos of a group: it fills in with the faces it saw most",
+        "Too many photos of a group in a database: more wrong matches",
+        "Either way, the data shapes whose faces it gets wrong"
       ],
       "art": "scale",
-      "notes": "**Say:** Everything we've learned today explains how this happens. A network's memory comes entirely from the examples it learned from, and every example deepens its own valley. Given a blurry input, a system settles on the stored pattern that fits best. If a group of people is rare in the training data, their valleys are shallow, and a blurry face from that group can roll into the valley of the majority instead. That's what happened with PULSE. The opposite problem happens too: police face recognition often searches databases of mug shots, and Black Americans appear in these databases more often than their share of the population would suggest. More photos means more chances of a wrong match, and face recognition has also been found to be less accurate for Black faces. People have been wrongly arrested as a result.\n\n**Do:** Click to reveal each point."
+      "notes": "**Say:** Everything we've learned today helps explain how this happens. An AI system can only fill in gaps using the examples it learned from. Given a blurry face, it looks for the stored faces that fit best. If a group of people is rare in its training data, it has learned very little about their faces, so it fills in the gaps with the kinds of faces it saw most often. That's what happened with PULSE. The opposite problem happens too: police face recognition often searches databases of mug shots, and Black Americans appear in these databases more often than their share of the population would suggest. More photos of a group means more chances of a wrong match, and face recognition has also been found to be less accurate for Black faces. People have been wrongly arrested as a result.\n\n**Do:** Click to reveal each point. If the class used the Hopfield playground, link back to it: a network can only recall the pictures it stored, so a damaged picture it never stored gets turned into one it did."
     },
     {
       "section": "ethics",
@@ -831,6 +861,9 @@ This is a presenter version of Session 2 for a 45-minute lesson. It follows the 
 ![](images/halle_berry_catwoman.png)
 ![](images/oprah_1.jpg)
 ![](images/visual_to_hippocampus.svg)
+![](images/fill_in/patches.svg)
+![](images/fill_in/diffusion.svg)
+![](images/fill_in/language.svg)
 ![](images/obama_pulse.png)
 [session_slides.mjs](widgets/session_slides.mjs)
 [title_slide.mjs](widgets/title_slide.mjs)
